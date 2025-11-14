@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Im Not Okay With This - Pequena e famosa série da Netflix</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #000; /* fundo preto */
+      color: #fff;
+      overflow-x: hidden;
+    }
+    .navbar {
+      background: linear-gradient(90deg, #000, #ffeb3b); /* preto e amarelo */
+    }
+    .navbar a { color: #fff !important; }
+    .carousel-item img { height: 350px; object-fit: cover; }
+    .card {
+      border: none;
+      background-color: #111;
+      color: #ffeb3b;
+      box-shadow: 0 4px 6px rgba(255,255,0,0.3);
+    }
+    .footer {
+      background: linear-gradient(90deg, #000, #ffeb3b);
+      color: #fff;
+      padding: 20px 0;
+    }
+    .footer a { color: #ffeb3b; text-decoration: none; }
+    .footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body data-bs-theme="light">
+
+<!-- Header -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">Im Not Okay With This</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#carousel">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cards">Informações</a></li>
+        <li class="nav-item"><a class="nav-link" href="#curiosidades">Curiosidades</a></li>
+        <li class="nav-item"><a class="nav-link" href="#footer">Contato</a></li>
+      </ul>
+      <!-- Botões de alternância -->
+      <div class="ms-3">
+        <button class="btn btn-light" onclick="document.body.setAttribute('data-bs-theme','light')">Light</button>
+        <button class="btn btn-dark" onclick="document.body.setAttribute('data-bs-theme','dark')">Dark</button>
+        <button class="btn btn-secondary" onclick="document.body.removeAttribute('data-bs-theme')">Auto</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Título simples -->
+<div class="text-center my-4">
+  <h1 class="fw-bold" style="color:#ffeb3b;">Im Not Okay With This - Pequena e famosa série da Netflix</h1>
+</div>
+
+<!-- Carousel -->
+<div id="carousel" class="carousel slide mt-3">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="i_am_not_ok_with_this_main.jpg" class="d-block w-100" alt="Sydney">
+    </div>
+    <div class="carousel-item">
+      <img src="patty.jpg" class="d-block w-100" alt="Stanley">
+    </div>
+    <div class="carousel-item">
+      <img src="102_KS_screenshot_65-696x442 copy.jpg" class="d-block w-100" alt="Dina">
+    </div>
+    <div class="carousel-item">
+      <img src="image.png" class="d-block w-100" alt="Netflix">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- Cards -->
+<section id="cards" class="container my-5">
+  <h2 class="text-center mb-4">Informações Educacionais e Elenco</h2>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="card p-3"><h5>Elenco Principal</h5><p>Sophia Lillis (Sydney), Wyatt Oleff (Stanley), Sofia Bryant (Dina).</p></div></div>
+    <div class="col-md-4"><div class="card p-3"><h5>Sobre a Série</h5><p>Baseada na obra de Charles Forsman, lançada pela Netflix em 2020.</p></div></div>
+    <div class="col-md-4"><div class="card p-3"><h5>Temas Educacionais</h5><p>Explora adolescência, amizade, luto e autodescoberta.</p></div></div>
+    <div class="col-md-6"><div class="card p-3"><h5>Produção</h5><p>Desenvolvida pelos criadores de Stranger Things e The End of the F***ing World.</p></div></div>
+    <div class="col-md-6"><div class="card p-3"><h5>Impacto Cultural</h5><p>Reconhecida por abordar temas sensíveis com humor e drama.</p></div></div>
+  </div>
+</section>
+
+<!-- Curiosidades -->
+<section id="curiosidades" class="container my-5">
+  <h2 class="text-center mb-4">Curiosidades sobre a Série</h2>
+  <p class="text-center">
+    A série foi cancelada após a primeira temporada devido à pandemia, mas conquistou fãs pelo mundo. 
+    A produção foi realizada pela Netflix em parceria com a 21 Laps Entertainment. 
+    O estilo visual e narrativo remete a outras obras cult, misturando drama adolescente com elementos sobrenaturais.
+  </p>
+</section>
+
+<!-- Footer -->
+<footer id="footer" class="footer">
+  <div class="container text-center">
+    <p><strong>Im Not Okay With This</strong> - Site informativo</p>
+    <p>CNPJ: 00.000.000/0001-00</p>
+    <p>Telefone: <a href="tel:+5511999999999">(11) 99999-9999</a></p>
+    <div class="d-flex justify-content-center gap-3">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">YouTube</a>
+    </div>
+    <hr class="bg-light">
+    <p class="mb-0">&copy; 2025 Im Not Okay With This - Todos os direitos reservados</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
